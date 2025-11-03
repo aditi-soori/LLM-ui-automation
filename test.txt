@@ -1,0 +1,10 @@
+click on input field PIN
+wait 1 second
+enter 1234
+wait 1 second
+click on Accounts
+wait 1 second
+scroll down
+click on account ending with 5678
+wait 1 second
+check Available Balance
